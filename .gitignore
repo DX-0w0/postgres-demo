@@ -1,0 +1,5 @@
+# Ignore the file containing secret database credentials
+.env
+
+# Ignore Node module folder
+node_modules
